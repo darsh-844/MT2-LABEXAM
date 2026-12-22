@@ -1,0 +1,14 @@
+{
+  "name": "mt2-labexam",
+  "version": "1.0.0",
+  "description": "Neighbourhood Grocery Store REST API and MongoDB lab examination solution",
+  "type": "module",
+  "main": "expressApp.js",
+  "scripts": {
+    "start": "node expressApp.js",
+    "dev": "node --watch expressApp.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
