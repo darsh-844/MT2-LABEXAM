@@ -180,7 +180,9 @@ app.delete("/items/:id", (req, res) => {
     message: "Item deleted successfully",
     item: deletedItem
   });
+  
 });
+
 
 app.use((req, res) => {
   res.status(404).json({ message: `Route not found: ${req.method} ${req.originalUrl}` });
