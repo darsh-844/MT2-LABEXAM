@@ -21,7 +21,6 @@ db.items.insertOne({
 
 db.items.find({ category: "Dairy" });
 
-
 db.items.find(
   { price: { $gte: 50, $lte: 130 } },
   { _id: 0, name: 1, price: 1 }
